@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity"
+      prefHeight="553.0" prefWidth="733.0"
+      xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="fr.univartois.butinfo.ihm.controller.PacmanController">
+   <children>
+      <BorderPane prefHeight="553.0" prefWidth="733.0">
+
+         <!-- Barre du haut : score et vies -->
+         <top>
+            <AnchorPane prefHeight="50.0" prefWidth="733.0" BorderPane.alignment="CENTER"
+                        style="-fx-background-color: #222; -fx-padding: 8;">
+               <children>
+                  <Label fx:id="scoreLabel" layoutX="14.0" layoutY="14.0"
+                         text="Score : 0"
+                         style="-fx-text-fill: white; -fx-font-size: 14;" />
+                  <Label fx:id="livesLabel" layoutX="580.0" layoutY="14.0"
+                         text="Vies : 3"
+                         style="-fx-text-fill: white; -fx-font-size: 14;" />
+               </children>
+            </AnchorPane>
+         </top>
+
+         <!-- Centre : la carte -->
+         <center>
+            <Pane prefHeight="450.0" prefWidth="733.0" BorderPane.alignment="CENTER"
+                  style="-fx-background-color: black;">
+               <children>
+                  <GridPane fx:id="map" layoutX="50.0" layoutY="5.0" />
+               </children>
+            </Pane>
+         </center>
+
+         <!-- Bas : bouton Start -->
+         <bottom>
+            <AnchorPane prefHeight="60.0" prefWidth="733.0" BorderPane.alignment="CENTER"
+                        style="-fx-background-color: #222;">
+               <children>
+                  <Button fx:id="startButton"
+                          layoutX="290.0" layoutY="8.0"
+                          prefHeight="44.0" prefWidth="153.0"
+                          text="Nouvelle partie"
+                          onAction="#onStartClicked"
+                          mnemonicParsing="false" />
+               </children>
+            </AnchorPane>
+         </bottom>
+
+      </BorderPane>
+   </children>
+</Pane>
