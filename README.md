@@ -82,12 +82,3 @@ src/main/
 2. `PacmanGame.newGame()` génère la carte avec `GameMapFactory`, place le joueur et les fantômes sur des cases vides, puis lance l'animation des fantômes.
 3. Le contrôleur affiche chaque case dans un `GridPane` avec des `ImageView` liées au contenu de la case : quand une gomme est mangée, l'image se met à jour toute seule.
 4. Les personnages sont aussi liés à la vue : quand leur ligne ou leur colonne change, leur sprite se déplace dans la grille.
-
-## Sujet du TP
-
-L'énoncé d'origine se trouve dans [index.md](index.md).
-
-## Auteurs
-
-- Squelette du projet : Romain Wallon — Université d'Artois
-- Développement : Pispisa Matheo
